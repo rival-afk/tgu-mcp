@@ -1,7 +1,7 @@
 #!/bin/sh
 #curl -fsSL https://raw.githubusercontent.com/rival-afk/tgu-mcp/main/install.sh | sh
 set -eu
-REPO="https://github.com/rival-afk/tgu-mcp.git"
+REPO="git+https://github.com/rival-afk/tgu-mcp.git"
 
 if command -v pipx >/dev/null 2>&1; then
   echo "→ pipx install --force tgu-mcp"

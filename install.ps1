@@ -1,6 +1,6 @@
 # irm https://raw.githubusercontent.com/rival-afk/tgu-mcp/main/install.ps1 | iex
 $ErrorActionPreference = 'Stop'
-$repo = 'https://github.com/rival-afk/tgu-mcp.git'
+$repo = 'git+https://github.com/rival-afk/tgu-mcp.git'
 
 if (Get-Command pipx -ErrorAction SilentlyContinue) {
     Write-Host '-> pipx install --force tgu-mcp'
