@@ -7,6 +7,23 @@
 
 ## Установка
 
+**Unix / macOS / Termux:**
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/rival-afk/tgu-mcp/main/install.sh | sh
+```
+
+**Windows (PowerShell):**
+
+```powershell
+irm https://raw.githubusercontent.com/rival-afk/tgu-mcp/main/install.ps1 | iex
+```
+
+Оба варианта ставят пакет (через pipx, если есть, иначе `pip`), а при наличии `opencode`
+сами регистрируют MCP-сервер глобально (потом нужно перезапустить OpenCode).
+
+Ручная установка:
+
 ```sh
 pip install git+https://github.com/rival-afk/tgu-mcp.git
 # или из исходников: pip install .

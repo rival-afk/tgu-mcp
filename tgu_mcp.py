@@ -37,7 +37,7 @@ server = MCPServer(
         "READ-only инструменты (list/read/get) можно звать свободно. "
         "send/reply/delete/react — только по явной просьбе пользователя."
     ),
-    version="1.0.0",
+    version="1.1.0",
 )
 
 
