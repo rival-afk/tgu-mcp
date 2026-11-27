@@ -13,7 +13,7 @@ else
     exit 1
   fi
   echo "→ $PY -m pip install --user --upgrade tgu-mcp"
-  "$PY" -m pip install --user --upgrade "$REPO"
+  "$PY" -m pip install --user --upgrade --no-cache-dir "$REPO"
 fi
 
 echo "✓ tgu-mcp установлен"

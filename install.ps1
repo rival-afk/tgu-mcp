@@ -8,10 +8,10 @@ if (Get-Command pipx -ErrorAction SilentlyContinue) {
 } else {
     if (Get-Command py -ErrorAction SilentlyContinue) {
         $py = 'py'
-        $pyArgs = @('-3', '-m', 'pip', 'install', '--upgrade', $repo)
+        $pyArgs = @('-3', '-m', 'pip', 'install', '--upgrade', '--no-cache-dir', $repo)
     } elseif (Get-Command python -ErrorAction SilentlyContinue) {
         $py = 'python'
-        $pyArgs = @('-m', 'pip', 'install', '--upgrade', $repo)
+        $pyArgs = @('-m', 'pip', 'install', '--upgrade', '--no-cache-dir', $repo)
     } else {
         throw 'Python не найден. Установи Python 3.11+ с https://www.python.org/downloads/'
     }
