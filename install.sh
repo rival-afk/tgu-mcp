@@ -1,5 +1,5 @@
 #!/bin/sh
-#curl -fsSL https://raw.githubusercontent.com/rival-afk/tgu-mcp/main/install.sh | sh
+#curl -fsSL https://github.com/rival-afk/tgu-mcp/raw/refs/heads/main/install.sh | sh
 set -eu
 REPO="git+https://github.com/rival-afk/tgu-mcp.git"
 

@@ -10,13 +10,13 @@
 **Unix / macOS / Termux:**
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/rival-afk/tgu-mcp/main/install.sh | sh
+curl -fsSL https://github.com/rival-afk/tgu-mcp/raw/refs/heads/main/install.sh | sh
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
-irm https://raw.githubusercontent.com/rival-afk/tgu-mcp/main/install.ps1 | iex
+irm https://github.com/rival-afk/tgu-mcp/raw/refs/heads/main/install.ps1 | iex
 ```
 
 Оба варианта ставят пакет (через pipx, если есть, иначе `pip`), а при наличии `opencode`
