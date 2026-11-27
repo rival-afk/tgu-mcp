@@ -11,13 +11,14 @@ Telegram-аккаунту через инструменты MCP.
 import asyncio
 import json
 import os
+import shutil
 import subprocess
 import sys
 
 from mcp.server.mcpserver import MCPServer
 from mcp.types import ToolAnnotations as ToolAnnotation
 
-TGU_BIN = os.environ.get("TGU", os.path.expanduser("~/projects/tgu/tgu"))
+TGU_BIN = os.environ.get("TGU") or shutil.which("tgu") or os.path.expanduser("~/projects/tgu/tgu")
 TGU_ARGS = os.environ.get("TGU_ARGS", "").split()
 TIMEOUT = int(os.environ.get("TGU_MCP_TIMEOUT", "120"))
 

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tgu-mcp"
+version = "1.0.0"
+description = "MCP-сервер поверх tgu: Telegram CLI как 20 инструментов для ИИ-агентов"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "rival-afk" }]
+keywords = ["telegram", "mcp", "tgu", "telethon", "cli", "opencode"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Environment :: Console",
+  "Topic :: Communications :: Chat",
+]
+dependencies = ["mcp>=2.0,<3"]
+
+[project.urls]
+Homepage = "https://github.com/rival-afk/tgu-mcp"
+Repository = "https://github.com/rival-afk/tgu-mcp"
+Issues = "https://github.com/rival-afk/tgu-mcp/issues"
+
+[project.scripts]
+tgu-mcp = "tgu_mcp:main"
+
+[tool.setuptools]
+py-modules = ["tgu_mcp"]
